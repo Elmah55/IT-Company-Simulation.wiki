@@ -1,1 +1,1 @@
-Welcome to the IT-Company-Simulation wiki!
+[TODOs](https://github.com/Elmah55/IT-Company-Simulation/wiki/TODOs)
